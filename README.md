@@ -1,142 +1,27 @@
 # For the Badge
 
-[![Built with Nuxt](https://forthebadge.com/api/badges/generate?primaryLabel=BUILT%20WITH&secondaryLabel=NUXT&primaryBGColor=%2331C4F3&secondaryBGColor=%2300DC82)](https://nuxt.com)
-[![Deployed on Cloudflare](https://forthebadge.com/api/badges/generate?primaryLabel=DEPLOYED%20ON&secondaryLabel=CLOUDFLARE&primaryBGColor=%23F38020&secondaryBGColor=%23E16A10)](https://workers.cloudflare.com)
+![Made with Crayons](https://raw.githubusercontent.com/andrewsbarbaro/for-the-badge/c15587825428d29ab32fd367de2c0a61833ba18f/public/badges/made-with-crayons.svg)
+![Fuck it Ship it](https://raw.githubusercontent.com/andrewsbarbaro/for-the-badge/c15587825428d29ab32fd367de2c0a61833ba18f/public/badges/fuck-it-ship-it.svg)
 [![License: MIT](https://forthebadge.com/api/badges/generate?primaryLabel=LICENSE&secondaryLabel=MIT&primaryBGColor=%23F0C419&secondaryBGColor=%23D4A017)](https://opensource.org/licenses/MIT)
-[![Open Collective](https://forthebadge.com/api/badges/generate?primaryLabel=OPEN%20COLLECTIVE&secondaryLabel=SUPPORT%20US&primaryBGColor=%237FADF2&secondaryBGColor=%235D8ED8)](https://opencollective.com/forthebadge)
 
 **Badges for badges' sake.**
 
-  [forthebadge.com](https://forthebadge.com)
+After twelve years of badges, bad puns, and countless build passes, it's time to say goodbye to For The Badge.
 
-## Features
+What started in 2014 as a small side project celebrating developer culture grew beyond anything we imagined. Our badges made their way into over 3 million READMEs and even Times Square.
 
-- **Custom Badge Creator** - Design badges with custom text, colors, and icons
-- **Pre-made Badges** - Browse a library of ready-to-use badges
-- **User Accounts** - Save and manage your badge collections
-- **Easy Sharing** - Copy badge URLs or download as images
+In 2023, we took things further with merch, news publications, developer awards, and new ways to bring personality to the developer community.
 
-## Tech Stack
+Most of all, we're grateful to everyone who contributed, shared, bought merch, or simply enjoyed the project. You made it what it was.
 
-- **Framework:** [Nuxt 4](https://nuxt.com) (Vue 3)
-- **Deployment:** [Cloudflare Workers](https://workers.cloudflare.com) via [NuxtHub](https://hub.nuxt.com)
-- **Database:** [Cloudflare D1](https://developers.cloudflare.com/d1/) (SQLite)
-- **KV Storage:** [Cloudflare KV](https://developers.cloudflare.com/kv/)
-- **ORM:** [Drizzle ORM](https://orm.drizzle.team)
-- **Auth:** [nuxt-auth-utils](https://github.com/Atinux/nuxt-auth-utils)
-- **Security:** [nuxt-security](https://nuxt-security.vercel.app)
+As life and priorities change, I can no longer give For The Badge the time it deserves. With hosting costs rising to support over 3 million monthly requests from 66,000+ visitors, it's time to close this chapter.
 
-## Getting Started
+Hosted badges will stop rendering on December 31, 2026, and all account data will be permanently deleted.
 
-### Prerequisites
+The GitHub repository will remain open source, with all rights to the project released. Fork it, host it, remix it, and make it your own.
 
-- [Node.js](https://nodejs.org/) 22+
-- [Yarn](https://yarnpkg.com/) (via Corepack)
-- [Wrangler CLI](https://developers.cloudflare.com/workers/wrangler/) (for Cloudflare deployment)
+Interested in taking over the domains forthebadge.com and bad.ge? Reach me at a@arfs.co
 
-### Installation
+Thank you for twelve incredible years. It's been a genuinely special ride.
 
-```bash
-# Enable Corepack for Yarn
-corepack enable
-
-# Clone the repository
-git clone https://github.com/forthebadge/for-the-badge.git
-cd for-the-badge
-
-# Install dependencies
-yarn install
-
-# Copy environment variables
-cp .env.example .env
-# Edit .env with your values
-```
-
-### Development
-
-```bash
-# Start development server
-yarn dev
-```
-
-The app will be available at `http://localhost:3000`.
-
-### Building
-
-```bash
-# Build for production
-yarn build
-
-# Preview production build locally
-yarn preview
-```
-
-## Configuration
-
-### Environment Variables
-
-See [`.env.example`](.env.example) for all available configuration options.
-
-**Required variables:**
-- `NUXT_SESSION_PASSWORD` - Session encryption password
-- `PASSWORD_PEPPER` - Additional password hashing security
-- `ACCOUNT_HMAC_SECRET` - HMAC secret for account operations
-- `BADGE_ENCRYPTION_KEY` - Encryption key for badge data
-- `REFERRAL_SQIDS_ALPHABET` - Alphabet for generating referral IDs
-
-### Cloudflare Setup
-
-1. Create a D1 database:
-   ```bash
-   wrangler d1 create forthebadge
-   ```
-
-2. Create a KV namespace:
-   ```bash
-   wrangler kv:namespace create KV
-   ```
-
-3. Update `wrangler.jsonc` with your database and KV IDs
-
-4. Set secrets:
-   ```bash
-   wrangler secret put NUXT_SESSION_PASSWORD
-   wrangler secret put PASSWORD_PEPPER
-   wrangler secret put ACCOUNT_HMAC_SECRET
-   wrangler secret put BADGE_ENCRYPTION_KEY
-   wrangler secret put REFERRAL_SQIDS_ALPHABET
-   ```
-
-## Scripts
-
-| Command | Description |
-|---------|-------------|
-| `yarn dev` | Start development server |
-| `yarn build` | Build for production |
-| `yarn preview` | Preview production build |
-| `yarn test` | Run tests |
-| `yarn test:coverage` | Run tests with coverage |
-| `yarn db:generate` | Generate database migrations |
-| `yarn security:check` | Run security audits |
-
-## Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Security
-
-For security concerns, please see [SECURITY.md](SECURITY.md).
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
-If you find For the Badge useful, consider supporting us on [Open Collective](https://opencollective.com/forthebadge).
-
-## Acknowledgments
-
-- Original [For the Badge](https://forthebadge.com) concept
-- All our [contributors](https://github.com/forthebadge/for-the-badge/graphs/contributors)
-- The Nuxt and Cloudflare communities
+— Andrew Fernandes Sbarbaro, Founder
