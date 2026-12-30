@@ -6,22 +6,20 @@
 
 **Badges for badges' sake.**
 
-After twelve years of badges, bad puns, and countless build passes, it's time to say goodbye to For The Badge.
+I'm excited to share that [For the Badge](https://forthebadge.com) will be continuing under new ownership.
 
-What started in 2014 as a small side project celebrating developer culture grew beyond anything we imagined. Our badges made their way into over 3 million READMEs and even Times Square.
+This will mark the third generation of For the Badge, and I couldn't be happier that the brand and community have an opportunity to continue evolving.
 
-In 2023, we took things further with merch, news publications, developer awards, and new ways to bring personality to the developer community.
+For those who have followed the journey, you know this has never just been a website. We've poured countless hours, passion, and plenty of blood, sweat, and tears into building something that grew into a genuinely meaningful community.
 
-Most of all, we're grateful to everyone who contributed, shared, bought merch, or simply enjoyed the project. You made it what it was.
+Just a few weeks ago, shutting everything down was a very real possibility. But I'm incredibly happy that this isn't where the story ends. 
 
-As life and priorities change, I can no longer give For The Badge the time it deserves. With hosting costs rising to support over 3 million monthly requests from 66,000+ visitors, it's time to close this chapter.
+I'm excited to welcome [Thibaut Lefrançois](https://github.com/thibautlfr) as the next person to take the reins and lead the site into its third generation. Having gotten to know his background and vision, I genuinely believe he's the right person to carry this community forward.
 
-Hosted badges will stop rendering on December 31, 2026, and all account data will be permanently deleted.
+For me, this marks the end of a very special chapter. I'll be stepping away and watching from the sidelines, forever proud of what we built and grateful to everyone who played a part in the journey.
 
-The GitHub repository will remain open source, with all rights to the project released. Fork it, host it, remix it, and make it your own.
+[Thibaut Lefrançois](https://github.com/thibautlfr), I wish you nothing but success. Make it your own, build something you're proud of, and most importantly, keep paying it forward.
 
-Interested in taking over the domains forthebadge.com and bad.ge? Reach me at a@arfs.co
+Sometimes the best way to preserve something meaningful isn't to hold onto it forever, but to find the right person to give it a future.
 
-Thank you for twelve incredible years. It's been a genuinely special ride.
-
-— Andrew Fernandes Sbarbaro, Founder
+Here's to the next chapter of [For the Badge](https://forthebadge.com) 👏
